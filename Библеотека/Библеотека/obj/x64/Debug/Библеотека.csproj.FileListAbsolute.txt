@@ -1,0 +1,88 @@
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\БазаДанных.accdb
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe.config
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\Библеотека.pdb
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.AssemblyReference.cache
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.MainForm.resources
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.Properties.Resources.resources
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.GenerateResource.cache
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.CoreCompileInputs.cache
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.pdb
+D:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.AddForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.AssemblyReference.cache
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.AddForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.LoginForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.MainForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.Properties.Resources.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.SearchForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.GenerateResource.cache
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.CoreCompileInputs.cache
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\obj\x64\Debug\Библеотека.pdb
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\БазаДанных.accdb
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe.config
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Библеотека\Библеотека\bin\x64\Debug\Библеотека.pdb
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\bin\x64\Debug\БазаДанных.accdb
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.AssemblyReference.cache
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.AddForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.LoginForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.MainForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.Properties.Resources.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.RegisterForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.SearchForm.resources
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.GenerateResource.cache
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.CoreCompileInputs.cache
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\obj\x64\Debug\Библеотека.pdb
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe.config
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe
+F:\МДК Шадрина\Практика\Система учета книг в библиотеке\Library\Библеотека\Библеотека\bin\x64\Debug\Библеотека.pdb
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\bin\x64\Debug\БазаДанных.accdb
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\bin\x64\Debug\Библеотека.exe.config
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\bin\x64\Debug\Библеотека.exe
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\bin\x64\Debug\Библеотека.pdb
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.csproj.AssemblyReference.cache
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.exe.config
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.AddForm.resources
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.LoginForm.resources
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.MainForm.resources
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.Properties.Resources.resources
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.RegisterForm.resources
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.SearchForm.resources
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.csproj.GenerateResource.cache
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.csproj.CoreCompileInputs.cache
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.exe
+C:\Users\misha\Desktop\Учебная практика 3 курс\Библеотека\obj\x64\Debug\Библеотека.pdb
+E:\proj\Библеотека\Библеотека\bin\x64\Debug\БазаДанных.accdb
+E:\proj\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe.config
+E:\proj\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe
+E:\proj\Библеотека\Библеотека\bin\x64\Debug\Библеотека.pdb
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.AssemblyReference.cache
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe.config
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.AddForm.resources
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.LoginForm.resources
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.MainForm.resources
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.Properties.Resources.resources
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.RegisterForm.resources
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.SearchForm.resources
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.GenerateResource.cache
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.CoreCompileInputs.cache
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe
+E:\proj\Библеотека\Библеотека\obj\x64\Debug\Библеотека.pdb
+C:\Users\misha\Desktop\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe.config
+C:\Users\misha\Desktop\Библеотека\Библеотека\bin\x64\Debug\Библеотека.exe
+C:\Users\misha\Desktop\Библеотека\Библеотека\bin\x64\Debug\Библеотека.pdb
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.AssemblyReference.cache
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe.config
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.AddForm.resources
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.LoginForm.resources
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.MainForm.resources
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.Properties.Resources.resources
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.RegisterForm.resources
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.SearchForm.resources
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.GenerateResource.cache
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.csproj.CoreCompileInputs.cache
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.exe
+C:\Users\misha\Desktop\Библеотека\Библеотека\obj\x64\Debug\Библеотека.pdb

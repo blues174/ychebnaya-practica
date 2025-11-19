@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<ArrayOfUser xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <User>
+    <Username>admin</Username>
+    <Password>admin123</Password>
+    <Role>admin</Role>
+  </User>
+  <User>
+    <Username>user</Username>
+    <Password>user123</Password>
+    <Role>user</Role>
+  </User>
+  <User>
+    <Username>1</Username>
+    <Password>11</Password>
+    <Role>user</Role>
+  </User>
+  <User>
+    <Username>Лёня</Username>
+    <Password>123</Password>
+    <Role>admin</Role>
+  </User>
+  <User>
+    <Username>Дима</Username>
+    <Password>123</Password>
+    <Role>user</Role>
+  </User>
+  <User>
+    <Username>Петя</Username>
+    <Password>123</Password>
+    <Role>user</Role>
+  </User>
+  <User>
+    <Username>Дмитрий Савин</Username>
+    <Password>123</Password>
+    <Role>admin</Role>
+  </User>
+</ArrayOfUser>
